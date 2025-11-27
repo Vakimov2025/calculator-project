@@ -17,9 +17,9 @@ public class Calculator {
         return a * b;
     }
 
-    public static int divide(int a, int b){
+    public static double divide(int a, int b){
 
-        return a/b;
+        return (double) a/b;
     }
 }
 
